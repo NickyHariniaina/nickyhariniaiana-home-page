@@ -1,10 +1,11 @@
-import { Github, Linkedin, Twitter, Mail, Send } from "lucide-react";
+import { Github, Linkedin, Twitter, Mail, Send, LucidePhone } from "lucide-react";
 
 const socials = [
-  { name: "GitHub", icon: Github, url: "https://github.com/yourusername" },
-  { name: "LinkedIn", icon: Linkedin, url: "https://linkedin.com/in/yourusername" },
-  { name: "Twitter", icon: Twitter, url: "https://twitter.com/yourusername" },
-  { name: "Email", icon: Mail, url: "mailto:your.email@example.com" },
+  { name: "GitHub", icon: Github, url: "https://github.com/ferrissuhi" },
+  { name: "LinkedIn", icon: Linkedin, url: "https://www.linkedin.com/in/ferrissusshi/" },
+  { name: "Twitter", icon: Twitter, url: "https://x.com/ferrissushi" },
+  { name: "Email", icon: Mail, url: "mailto:ferrissushi@gmail.com" },
+{ name: "Phone", icon: LucidePhone, url: "tel:+261381584053" },
 ];
 
 const FooterSection = () => {
@@ -17,11 +18,11 @@ const FooterSection = () => {
             Let's Build Something Together
           </h2>
           <p className="text-sm sm:text-base text-muted-foreground max-w-lg mx-auto mb-6 sm:mb-8 px-4">
-            I'm always open to discussing new projects, creative ideas, 
+            I'm always open to discussing new projects, creative ideas,
             or opportunities to be part of your vision.
           </p>
           <a
-            href="mailto:your.email@example.com"
+            href="mailto:ferrissushi@gmail.com"
             className="inline-flex items-center gap-2 px-6 sm:px-8 py-3 sm:py-4 bg-primary text-primary-foreground text-sm sm:text-base font-medium rounded-full hover-lift hover-glow transition-all"
           >
             <Send className="w-5 h-5" />
@@ -48,7 +49,7 @@ const FooterSection = () => {
         {/* Copyright */}
         <div className="pt-8 border-t border-border">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Your Name. Built with passion and lots of coffee.
+            © {new Date().getFullYear()} ferrissushi. Built with passion and love :)
           </p>
         </div>
       </div>

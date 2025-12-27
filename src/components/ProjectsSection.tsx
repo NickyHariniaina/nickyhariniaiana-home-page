@@ -1,4 +1,7 @@
 import { ExternalLink, Github } from "lucide-react";
+import xtrmvPreview from "../assets/xtrmv.jpg";
+import shirugamePreview from "../assets/shirugame.jpg";
+import igliePreview from "../assets/iglie.jpg";
 
 interface Project {
   title: string;
@@ -11,39 +14,52 @@ interface Project {
 
 const projects: Project[] = [
   {
-    title: "Distributed Cache System",
-    description: "A high-performance distributed caching solution built with Rust, featuring consistent hashing and automatic node discovery.",
-    url: "https://github.com/yourusername/distributed-cache",
-    github: "https://github.com/yourusername/distributed-cache",
-    tags: ["Rust", "Distributed Systems", "Redis"],
-    preview: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&h=400&fit=crop",
+    title: "xtrmv",
+    description: "A simple vim-like text editor built in Rust.",
+    url: "https://crates.io/crates/xtrmv",
+    github: "https://github.com/ferrissuhi/xtrmv",
+    tags: ["Rust", "CLI", "Text Editor"],
+    preview: xtrmvPreview,
   },
   {
-    title: "API Gateway",
-    description: "Lightweight API gateway with rate limiting, authentication, and request routing. Built for microservices architectures.",
-    url: "https://github.com/yourusername/api-gateway",
-    github: "https://github.com/yourusername/api-gateway",
-    tags: ["Go", "Microservices", "Docker"],
-    preview: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&h=400&fit=crop",
+    title: "Shirugame",
+    description: "A trivia game web-app for computer science enthusiasts.",
+    url: "https://shirugame.onrender.com/",
+    github: "https://github.com/ferrissushi/shirugame-trivia-dev",
+    tags: [
+      "TypeScript",
+      "Next.js",
+      "Tailwind CSS",
+      "Prisma",
+      "PostgreSQL",
+      "Shadcn UI",
+    ],
+    preview: shirugamePreview,
   },
   {
-    title: "Real-time Analytics Engine",
-    description: "Stream processing engine for real-time data analytics with sub-millisecond latency. Handles millions of events per second.",
-    url: "https://github.com/yourusername/analytics-engine",
-    github: "https://github.com/yourusername/analytics-engine",
-    tags: ["Java", "Kafka", "Time-series"],
-    preview: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
+    title: "IGLie",
+    description:
+      "A basic web application to send and receive anonymous messages.",
+    url: "https://iglie.vercel.app/",
+    github: "https://github.com/ferrissushi",
+    tags: ["JavaScript", "React", "Node.js", "PostgreSQL", "Vercel"],
+    preview: igliePreview,
   },
 ];
 
 const ProjectsSection = () => {
   return (
-    <section id="projects" className="py-16 sm:py-24 px-6 sm:px-8 lg:px-12 bg-gradient-subtle">
+    <section
+      id="projects"
+      className="py-16 sm:py-24 px-6 sm:px-8 lg:px-12 bg-gradient-subtle"
+    >
       <div className="max-w-3xl mx-auto">
-        <h2 className="text-2xl sm:text-3xl font-bold mb-2 text-foreground">Projects</h2>
+        <h2 className="text-2xl sm:text-3xl font-bold mb-2 text-foreground">
+          Projects
+        </h2>
         <p className="text-sm sm:text-base text-muted-foreground mb-8 sm:mb-12 max-w-2xl">
-          A selection of projects that showcase my expertise in backend development, 
-          system design, and performance optimization.
+          Here are some of the projects I've worked on. Feel free to explore
+          them and check out the code on GitHub!
         </p>
 
         <div className="space-y-6 sm:space-y-8">
@@ -117,7 +133,9 @@ const ProjectsSection = () => {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 text-sm text-primary hover:underline font-mono"
                     >
-                      <span className="truncate max-w-xs">{project.url.replace("https://", "")}</span>
+                      <span className="truncate max-w-xs">
+                        {project.url.replace("https://", "")}
+                      </span>
                       <ExternalLink className="w-3 h-3 flex-shrink-0" />
                     </a>
                   </div>

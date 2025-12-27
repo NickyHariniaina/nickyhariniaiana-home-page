@@ -1,4 +1,4 @@
-import blenderShowcase from "@/assets/blender-showcase.jpg";
+import blenderShowcase from "@/assets/cofeerust .png";
 import { Palette, Box, Lightbulb } from "lucide-react";
 
 const hobbies = [

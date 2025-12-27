@@ -22,8 +22,7 @@ const SectionNav = () => {
   useEffect(() => {
     const handleScroll = () => {
       const currentScrollY = window.scrollY;
-      
-      // Hide/show navbar based on scroll direction
+
       if (currentScrollY > lastScrollY && currentScrollY > 100) {
         setIsVisible(false);
       } else {
@@ -31,7 +30,6 @@ const SectionNav = () => {
       }
       setLastScrollY(currentScrollY);
 
-      // Update active section
       const scrollPosition = currentScrollY + 150;
       for (const section of sections) {
         const element = document.getElementById(section.id);
@@ -63,7 +61,7 @@ const SectionNav = () => {
   };
 
   return (
-    <nav 
+    <nav
       className={`fixed top-4 sm:top-6 left-1/2 -translate-x-1/2 z-50 bg-card/80 backdrop-blur-md border border-border rounded-full px-1.5 sm:px-2 py-1.5 sm:py-2 shadow-lg transition-all duration-300 ${
         isVisible ? "translate-y-0 opacity-100" : "-translate-y-20 opacity-0"
       }`}
